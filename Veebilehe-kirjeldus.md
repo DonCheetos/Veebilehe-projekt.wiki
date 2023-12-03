@@ -1,0 +1,1 @@
+Sellel veebilehel tutvustame külalstajatele Euroopa, Jaapani ja USA autokultuuride kohta. Kus igal Riigil on oma unikaalne auto ajalugu, välimus ja ehitus.
