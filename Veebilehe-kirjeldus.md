@@ -1,1 +1,1 @@
-Sellel veebilehel tutvustame külalstajatele Euroopa, Jaapani ja USA autokultuuride kohta. Kus igal riigil on oma unikaalne autode ajalugu, välimus ja ehitus.
+Tere tulemast meie veebilehele, kus tutvustame külalistele Euroopa, Jaapani ja USA autokultuure. Igaühel neist riikidest on oma unikaalne autode ajalugu, disain ja ehitus, ning me kutsume teid avastama nende põnevaid erinevusi ja sarnasusi.
